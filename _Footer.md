@@ -1,5 +1,9 @@
 <h1>Week 8</h1>
 <p>(6/26/2019) - (7/3/2019)</p>
+<h3>Goals for Week?<h3>
+<p>1 - Create substantial changes to Attack Map.</p>
+<p>2 - Gain exposure to Nifi and AWS Cloudwatch.</p>
+<p>3 - Start studying AWS Practitioner material in preparation for certification.</p>
 <h3>What have I done?</h3>
 <p>1 - Implemented a Choropleth to local machine Attack Map to make more evident areas being attacked. </p>
 <p>2 - </p>
@@ -10,6 +14,8 @@
 
 <h3>Results:</h3> 
 <p>1 - </p>
+<h3>Reflection:<h3>
+<p>Goal 1: <b>Success</b> </p>
 <h3>Going Forward?<h3>
 <h4>1st Rock:</h4>
 <p> - I need to update some files on the non-prod server to make the Attack Map runnable and visible (a few of the necessary files are either not up-to-date with syntax or not reflecting changes made to the map during development)</p>
