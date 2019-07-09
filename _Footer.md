@@ -1,20 +1,20 @@
 <h1>Week 8</h1>
 <p>(6/26/2019) - (7/3/2019)</p>
 <h3>Goals for Week?<h3>
-<p>1 - Create substantial changes to Attack Map.</p>
-<p>2 - Gain exposure to Nifi and AWS Cloudwatch.</p>
-<p>3 - Start studying AWS Practitioner material in preparation for certification.</p>
+<p>Goal 1 - Create substantial changes to Attack Map.</p>
+<p>Goal 2 - Gain exposure to Nifi and AWS Cloudwatch.</p>
+<p>Goal 3 - Start studying AWS Practitioner material in preparation for certification.</p>
 <h3>What have I done?</h3>
 <p>1 - Implemented a Choropleth to local machine Attack Map to make more evident areas being attacked. </p>
-<p>2 - </p>
 <h3>How?</h3>
 <p>1 - I utilized GeoJSON repositories found online and created a coordinate dictionary for countries on the Attack Map.</p>
 <p> - I created a function (findChoropleth) that takes an IP address's latitude-longitude data and parses through the previously mentioned coordinate dictionary to detect what country the IP address resides in.
 <p> - I utilized Mapbox functions to create colored overlays that would be plotted at the location that the findChoropleth function returns.</p>
 <h3>Results:</h3> 
-<p>1 - </p>
+<p>1 - Map is accurately generating overlays when alerts are plotted on the map. Currently only one overlay is being generated over Ohio because all alerts still point back to Cincinnati.</p>
 <h3>Reflection:<h3>
-<p>Goal 1: <b>Success</b>- adding a Choropleth to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
+<p>Goal 1: <b>_Success_</b>- adding a Choropleth to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
+<p>Goal 2: <b>Success</b>- adding a Choropleth to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
 <h3>Going Forward?<h3>
 <h4>1st Rock:</h4>
 <p> - I need to update some files on the non-prod server to make the Attack Map runnable and visible (a few of the necessary files are either not up-to-date with syntax or not reflecting changes made to the map during development)</p>
