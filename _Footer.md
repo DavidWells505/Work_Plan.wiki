@@ -1,13 +1,13 @@
 <h1>Week 8</h1>
 <p>(6/26/2019) - (7/3/2019)</p>
-<h2>What have I done?</h2>
+<h3>What have I done?</h3>
 <p>1 - Implemented a choropleth to local machine Attack Map to make more evident areas being attacked. </p>
 <p>2 - </p>
-<h2>How?</h2>
+<h3>How?</h3>
 <p>1 - I utilized GeoJSON repositories found online and created functions that would plot the coordinates retrieved from these repositories on the Attack Map.</p>
-<h2>Results:</h2> 
+<h3>Results:</h3> 
 <p>1 - </p>
-<h2>Going Forward?<h2>
+<h3>Going Forward?<h3>
 <p> - I need to update some files on the non-prod server to make the Attack Map runnable and visible (a few of the necessary files are either not up-to-date with syntax or not reflecting changes made to the map during development)</p>
 
 <h1>Week 9</h1>
@@ -15,7 +15,7 @@
 <h3>What have I done?</h3>
 
 
-<h2>Going Forward?</h2>
+<h3>Going Forward?</h3>
 <h3>1st Rock:</h3>
 <p>1 - I need to include GeoJSON border data for as many more countries as possible into map.js file and update Choropleth function to reflect these additions.</p>
 <p>1 - transferred files for updated Attack Map from local machine to non-prod server. Performed debugging and modified outdated syntax to make Attack Map on non-prod server runnable. </p>
