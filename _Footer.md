@@ -38,6 +38,7 @@
 <h3>What have I done?</h3>
 <p>1 - transferred files for updated Attack Map from local machine to non-prod server. Performed debugging and modified outdated syntax to make Attack Map on non-prod server runnable. </p>
 <h3>How?</h3>
+<p>1 - Used MobaXTerm to transfer files old files out and transfer new files in. Also used Moba to vim into files on server and make necessary changes to make Attack Map files runnable.
 <h3>Results:</h3>
 <p>1 - non-prod Attack Map is now runnable and is accurately displaying all updates made to its files.</p>
 <h3>Reflection:</h3>
