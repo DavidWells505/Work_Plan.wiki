@@ -15,7 +15,7 @@
 <h3>Results:</h3> 
 <p>1 - </p>
 <h3>Reflection:<h3>
-<p>Goal 1: <font color="green"><b>Success</b></font>  </p>
+<p>Goal 1: <font color="red"><b>Success</b></font>  </p>
 <h3>Going Forward?<h3>
 <h4>1st Rock:</h4>
 <p> - I need to update some files on the non-prod server to make the Attack Map runnable and visible (a few of the necessary files are either not up-to-date with syntax or not reflecting changes made to the map during development)</p>
