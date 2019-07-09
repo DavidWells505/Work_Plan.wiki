@@ -6,13 +6,16 @@
 <p>Goal 3 - Start studying AWS Practitioner material in preparation for certification.</p>
 <h3>What have I done?</h3>
 <p>1 - Implemented a Choropleth to local machine Attack Map to make more evident areas being attacked. </p>
+<p>2 - Updated HTML and CSS files on local machine to include legend for Attack Densities and counter for Top countries being attacked.
 <h3>How?</h3>
 <p>1 - I utilized GeoJSON repositories found online and created a coordinate dictionary for countries on the Attack Map.</p>
 <p> - I created a function (findChoropleth) that takes an IP address's latitude-longitude data and parses through the previously mentioned coordinate dictionary to detect what country the IP address resides in.
 <p> - I utilized Mapbox functions to create colored overlays that would be plotted at the location that the findChoropleth function returns.</p>
+<p>2 - I created some containers and implemented some text editing options in the HTML and CSS files to get the legends and containers to display on the front end.</p> 
 <h3>Results:</h3> 
 <p>1 - Map is accurately generating overlays when alerts are plotted on the map. Currently only one overlay is being generated over Ohio because all alerts still point back to Cincinnati.</p>
 <h3>Reflection:<h3>
+<p>2 - Legend displays showing the range for each colored overlay and container displays showing top countries/states as source IP addresses.</p>
 <p>Goal 1: <b>Success</b>- adding Choropleth functionality to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
 <p>Goal 2: <b>Fail</b>- Did not effectively utilize time to gain exposure to these two agents.</p>
 <p>Goal 3: <b>Fail</b>- Did not effectively utilize time to study for AWS Practitioner Certification.</p>
@@ -23,7 +26,7 @@
 <h4>Goal 2:</h4>
 <p> - I will set dedicated time to gain a low-level understanding about Nifi and AWS Cloudwatch.
 <h4>Goal 3:</h4>
-<p> - I
+<p> - I will set dedicated time to study up on AWS Practitioner Certification material.
 
 <h1>Week 9</h1>
 <p>(7/3/2019) - (7/10/2019)</p>
@@ -32,4 +35,5 @@
 <h3>Going Forward?</h3>
 <h4>1st Rock:</h4>
 <p>1 - I need to include GeoJSON border data for as many more countries as possible into map.js file and update Choropleth function to reflect these additions.</p>
-<p>2 - I need to store Top Attack Density data somewhere other than map.js so that the data is not wiped when the HTML is refreshed. </p>
+<p>2 - I need to store Top Attack Density data somewhere other than map.js so that the data is not wiped when the HTML is refreshed.</p>
+<p>3 - I need to update prod Attack Map using non-prod changes
