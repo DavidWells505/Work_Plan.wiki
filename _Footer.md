@@ -14,8 +14,8 @@
 <p>2 - I created some containers and implemented some text editing options in the HTML and CSS files on local machine to get the legends and containers to display on the front end.</p> 
 <h3>Results:</h3> 
 <p>1 - Map is accurately generating overlays when alerts are plotted on the map. Currently only one overlay is being generated over Ohio because all alerts still point back to Cincinnati.</p>
-<h3>Reflection:<h3>
 <p>2 - Legend displays showing the range for each colored overlay and container displays showing top countries/states as source IP addresses.</p>
+<h3>Reflection:<h3>
 <p>Goal 1: <b>Success</b>- adding Choropleth functionality to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
 <p>Goal 2: <b>Fail</b>- Did not effectively utilize time to gain exposure to these two agents.</p>
 <p>Goal 3: <b>Fail</b>- Did not effectively utilize time to study for AWS Practitioner Certification.</p>
