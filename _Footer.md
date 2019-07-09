@@ -41,8 +41,12 @@
 <h3>Results:</h3>
 <p>1 - non-prod Attack Map is now runnable and is accurately displaying all updates made to its files.</p>
 <h3>Reflection:</h3>
+<p>Goal 1:</p>
+<p>Goal 2:</p>
+<p>Goal 3:</p>
+<p>Goal 4:</p>
 <h3>Going Forward?</h3>
-<h4>1st Rock:</h4>
+<h4>Goal 1:</h4>
 <p>1 - I need to include GeoJSON border data for as many more countries as possible into map.js file and update Choropleth function to reflect these additions.</p>
 <p>2 - I need to store Top Attack Density data somewhere other than map.js so that the data is not wiped when the HTML is refreshed.</p>
 <p>3 - I need to update prod Attack Map using non-prod changes.</p>
