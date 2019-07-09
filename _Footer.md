@@ -31,10 +31,10 @@
 <h1>Week 9</h1>
 <p>(7/3/2019) - (7/10/2019)</p>
 <h3>Goals for Week?<h3>
-<p>Goal 1 - Finalize changes to Attack Map and update prod Attack Map.</p>
-<p>Goal 2 - Gain exposure to Nifi and AWS Cloudwatch.</p>
-<p>Goal 3 - Start studying AWS Practitioner material in preparation for certification.</p>
-<h3>What have I done?</h3>
+<p>Goal 1 - Finalize changes to non-prod Attack Map and update prod Attack Map.</p>
+<p>Goal 2 - Create 5 mid-severity alerts and 5 high-severity alerts in MCAS</p>
+<p>Goal 3 - Gain exposure to Nifi and AWS Cloudwatch.</p>
+<p>Goal 4 - Start studying AWS Practitioner material in preparation for certification.</p>
 <h3>What have I done?</h3>
 <p>1 - transferred files for updated Attack Map from local machine to non-prod server. Performed debugging and modified outdated syntax to make Attack Map on non-prod server runnable. </p>
 <h3>Going Forward?</h3>
