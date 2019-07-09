@@ -13,12 +13,17 @@
 <h3>Results:</h3> 
 <p>1 - Map is accurately generating overlays when alerts are plotted on the map. Currently only one overlay is being generated over Ohio because all alerts still point back to Cincinnati.</p>
 <h3>Reflection:<h3>
-<p>Goal 1: <b>_Success_</b>- adding a Choropleth to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
-<p>Goal 2: <b>Success</b>- adding a Choropleth to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
+<p>Goal 1: <b>Success</b>- adding Choropleth functionality to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
+<p>Goal 2: <b>Fail</b>- Did not effectively utilize time to gain exposure to these two agents.</p>
+<p>Goal 3: <b>Fail</b>- Did not effectively utilize time to study for AWS Practitioner Certification.</p>
 <h3>Going Forward?<h3>
-<h4>1st Rock:</h4>
+<h4>Goal 1:</h4>
 <p> - I need to update some files on the non-prod server to make the Attack Map runnable and visible (a few of the necessary files are either not up-to-date with syntax or not reflecting changes made to the map during development)</p>
 <p> - I need to have a new log source send logs to the Attack Map server for diversity in logs. Current potential log sources are Infoblox and NX Helix. 
+<h4>Goal 2:</h4>
+<p> - I will set dedicated time to gain a low-level understanding about Nifi and AWS Cloudwatch.
+<h4>Goal 3:</h4>
+<p> - I
 
 <h1>Week 9</h1>
 <p>(7/3/2019) - (7/10/2019)</p>
