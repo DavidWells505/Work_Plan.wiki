@@ -11,7 +11,7 @@
 <p>1 - I utilized GeoJSON repositories found online and created a coordinate dictionary for countries on the Attack Map.</p>
 <p> - I created a function (findChoropleth) that takes an IP address's latitude-longitude data and parses through the previously mentioned coordinate dictionary to detect what country the IP address resides in.
 <p> - I utilized Mapbox functions to create colored overlays that would be plotted at the location that the findChoropleth function returns.</p>
-<p>2 - I created some containers and implemented some text editing options in the HTML and CSS files to get the legends and containers to display on the front end.</p> 
+<p>2 - I created some containers and implemented some text editing options in the HTML and CSS files on local machine to get the legends and containers to display on the front end.</p> 
 <h3>Results:</h3> 
 <p>1 - Map is accurately generating overlays when alerts are plotted on the map. Currently only one overlay is being generated over Ohio because all alerts still point back to Cincinnati.</p>
 <h3>Reflection:<h3>
