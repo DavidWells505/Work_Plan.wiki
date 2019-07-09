@@ -7,3 +7,7 @@
 <p>1 - I utilized GeoJSON repositories found online and created functions that would plot the coordinates retrieved from these repositories on the Attack Map.</p>
 <h3>Results:</h3> 
 <p>1 - </p>
+
+<h1>Week 9</h1>
+<p>(7/3/2019) - (7/10/2019)</p>
+<h3>What have I done?</h3>
