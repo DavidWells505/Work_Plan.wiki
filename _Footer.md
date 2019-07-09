@@ -13,4 +13,9 @@
 <h1>Week 9</h1>
 <p>(7/3/2019) - (7/10/2019)</p>
 <h3>What have I done?</h3>
+
+
+<h3>Going Forward?</h3>
+<h2>1st Rock:</h2>
+<p>1 - I need to include GeoJSON border data for as many more countries as possible into map.js file and update Choropleth function to reflect these additions.</p>
 <p>1 - transferred files for updated Attack Map from local machine to non-prod server. Performed debugging and modified outdated syntax to make Attack Map on non-prod server runnable. </p>
