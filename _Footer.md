@@ -4,8 +4,8 @@
 <p>1 - Implemented a Choropleth to local machine Attack Map to make more evident areas being attacked. </p>
 <p>2 - </p>
 <h3>How?</h3>
-<p>1 - I utilized GeoJSON repositories found online and created functions that would plot the coordinates retrieved from these repositories on the Attack Map.
-- </p>
+<p>1 - I utilized GeoJSON repositories found online and created functions that would plot the coordinates retrieved from these repositories on the Attack Map.</p>
+<p> - I utilized Mapbox functions to create colored overlays that would appear on the Attack map as an alert is plotted.</p>
 
 <h3>Results:</h3> 
 <p>1 - </p>
