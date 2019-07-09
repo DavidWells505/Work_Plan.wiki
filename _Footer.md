@@ -6,7 +6,7 @@
 <p>Goal 3 - Start studying AWS Practitioner material in preparation for certification.</p>
 <h3>What have I done?</h3>
 <p>1 - Implemented a Choropleth to local machine Attack Map to make more evident areas being attacked. </p>
-<p>2 - Updated HTML and CSS files on local machine to include legend for Attack Densities and counter for Top countries being attacked.
+<p>2 - Updated HTML and CSS files on local machine to include legend for Attack Densities and counter for top countries being attacked.
 <h3>How?</h3>
 <p>1 - I utilized GeoJSON repositories found online and created a coordinate dictionary for countries on the Attack Map.</p>
 <p> - I created a function (findChoropleth) that takes an IP address's latitude-longitude data and parses through the previously mentioned coordinate dictionary to detect what country the IP address resides in.
