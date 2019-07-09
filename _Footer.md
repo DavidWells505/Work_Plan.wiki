@@ -11,14 +11,14 @@
 <p>1 - I utilized GeoJSON repositories found online and created a coordinate dictionary for countries on the Attack Map.</p>
 <p> - I created a function (findChoropleth) that takes an IP address's latitude-longitude data and parses through the previously mentioned coordinate dictionary to detect what country the IP address resides in.
 <p> - I utilized Mapbox functions to create colored overlays that would be plotted at the location that the findChoropleth function returns.</p>
-
 <h3>Results:</h3> 
 <p>1 - </p>
 <h3>Reflection:<h3>
-<p>Goal 1: <font color="red"><b>Success</b></font>  </p>
+<p>Goal 1: <b>Success</b>- adding a Choropleth to the Attack Map will add more clarity to what specific countries are being affected by attacks.</p>
 <h3>Going Forward?<h3>
 <h4>1st Rock:</h4>
 <p> - I need to update some files on the non-prod server to make the Attack Map runnable and visible (a few of the necessary files are either not up-to-date with syntax or not reflecting changes made to the map during development)</p>
+<p> - I need to have a new log source send logs to the Attack Map server for diversity in logs. Current potential log sources are Infoblox and NX Helix. 
 
 <h1>Week 9</h1>
 <p>(7/3/2019) - (7/10/2019)</p>
