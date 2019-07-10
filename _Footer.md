@@ -53,4 +53,5 @@
 <p>1 - I need to include GeoJSON border data for as many more countries as possible into map.js file and update Choropleth function to reflect these additions.</p>
 <p>2 - I need to store Top Attack Density data somewhere other than map.js so that the data is not wiped when the HTML is refreshed.</p>
 <p>3 - I need to update prod Attack Map using non-prod changes.</p>
+<p>4 - I need to add a new source to the Attack Map for alert detection.</p>
 
